@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399234693367",
+    "project_id": "family-tree-6df14",
+    "storage_bucket": "family-tree-6df14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399234693367:android:0197f97987ceb7af59bbf2",
+        "android_client_info": {
+          "package_name": "com.example.family_trees"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp1uHGn9VoKjgSB7MFsqZrvLvYOOL4GYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
